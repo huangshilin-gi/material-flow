@@ -1,0 +1,12 @@
+[
+  {
+    "query": "试用期被公司辞退有经济补偿吗",
+    "expectedChunk": "不符合录用条件",
+    "relevantDoc": "劳动合同法_20121228.docx"
+  },
+  {
+    "query": "网购商品七天无理由退货有哪些例外",
+    "expectedChunk": "定作商品",
+    "relevantDoc": "消费者权益保护法_20131025.docx"
+  }
+]

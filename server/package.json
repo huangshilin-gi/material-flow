@@ -1,0 +1,43 @@
+{
+  "name": "legal-rag-knowledge-base",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch bin/www.ts",
+    "start": "NODE_ENV=production node dist/bin/www.js",
+    "build": "tsc -p tsconfig.json",
+    "ingest": "tsx src/scripts/ingest.ts",
+    "ingest:prod": "NODE_ENV=production node dist/src/scripts/ingest.js src/data",
+    "eval:recall": "tsx tests/evaluateRecall.ts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@langchain/cohere": "latest",
+    "@langchain/community": "latest",
+    "@langchain/core": "latest",
+    "@langchain/langgraph": "^1.4.8",
+    "@langchain/openai": "latest",
+    "@langchain/textsplitters": "^1.0.1",
+    "cors": "latest",
+    "dotenv": "latest",
+    "express": "latest",
+    "helmet": "latest",
+    "langchain": "latest",
+    "mammoth": "^1.12.0",
+    "morgan": "latest",
+    "pdf-parse": "^2.4.5",
+    "pg": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@types/cors": "latest",
+    "@types/express": "latest",
+    "@types/morgan": "latest",
+    "@types/node": "latest",
+    "@types/pg": "^8.20.0",
+    "tsx": "latest",
+    "typescript": "latest",
+    "vitest": "latest"
+  }
+}

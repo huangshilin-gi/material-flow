@@ -1,0 +1,46 @@
+# dependencies
+node_modules/
+.pnpm-store
+
+# build output
+dist/
+build/
+*.tsbuildinfo
+
+# environment variables
+.env
+.env.local
+.env.*.local
+.env.production
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs
+*.log
+npm-debug.log
+lerna-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# testing
+coverage/
+.nyc_output/
+
+# temporary
+tmp/
+temp/
+
+docker-compose.yml
+
+test-db-local.mjs
